@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#eaf2f5">
+<title>Kiều Xuân Thư · 乔春书</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Serif:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&family=Ma+Shan+Zheng&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--ink:#243d53;--blue:#6689a8;--blue2:#dce9ef;--pale:#f4f7f5;--paper:#fbf8ef;--gold:#b59a62;--muted:#7b8790;--line:#d9d4c6;--shadow:0 18px 50px #39556a18}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font-family:'Noto Serif','Noto Serif SC',serif;background:radial-gradient(ellipse at 10% 10%,#dceaf0 0,transparent 38%),radial-gradient(ellipse at 90% 35%,#e8e4d5 0,transparent 32%),linear-gradient(135deg,#e9f1f3,#f7f5ec 55%,#e4edf0);min-height:100vh}
+.han-calligraphy{font-family:'Ma Shan Zheng','Noto Serif SC',serif!important;font-weight:400;letter-spacing:3px}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.13'/%3E%3C/svg%3E")}
+header{max-width:1180px;margin:auto;padding:28px 26px 12px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:15px}.seal{font-family:'Ma Shan Zheng','Noto Serif SC';width:54px;height:54px;border:1px solid var(--gold);outline:1px solid #b59a6266;outline-offset:4px;border-radius:50%;display:grid;place-items:center;color:#567b99;font-family:'Noto Serif SC';font-size:25px;background:#f9f7ef}
+.brand h1{font:600 27px 'Playfair Display','Noto Serif',serif;letter-spacing:4px;margin:0}.brand p{margin:4px 0 0;color:#82909a;letter-spacing:3px;font-size:10px}
+.header-actions{display:flex;gap:9px;flex-wrap:wrap}
+button,.btn{border:1px solid #c6d2d5;background:#f9fbf8;color:var(--ink);border-radius:999px;padding:10px 16px;font:600 13px 'DM Sans';cursor:pointer;transition:.2s}
+button:hover,.btn:hover{background:#e6eff2;transform:translateY(-1px)}button.primary{background:#557b99;color:white;border-color:#557b99}button.gold{border-color:#c7b17e;color:#8d7544;background:#fbf8ef}
+.hero{max-width:1180px;margin:20px auto 24px;padding:0 26px}.hero-inner{position:relative;overflow:hidden;border:1px solid #c9b783;border-radius:22px;background:linear-gradient(110deg,#fdfbf4ee,#e8f0f1ee 68%,#dce9ee);box-shadow:var(--shadow);padding:44px 48px;min-height:250px}
+.hero-inner:after{content:"鶴";position:absolute;right:7%;top:-34px;font:200px 'Noto Serif SC';color:#7896a522;transform:rotate(8deg)}
+.hero-kicker{color:#a58c58;letter-spacing:5px;font-size:11px}.hero h2{font:600 clamp(32px,5vw,54px) 'Playfair Display','Noto Serif',serif;letter-spacing:7px;margin:14px 0 8px;color:#345773}.hero .sub{font:24px 'Playfair Display','Noto Serif',serif;letter-spacing:5px;color:#a18a5d}.hero p{max-width:570px;line-height:1.9;color:#6e7c84;margin:18px 0 0}
+main{max-width:1180px;margin:0 auto;padding:0 26px 60px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:22px}.stat{background:#fbfaf4d9;border:1px solid #d7cfb8;border-radius:16px;padding:17px 20px;text-align:center;box-shadow:0 8px 25px #52687b0b}.stat b{display:block;font:600 27px 'Playfair Display';color:#557b99}.stat span{font-size:12px;color:#7d8588}
+.layout{display:grid;grid-template-columns:230px 1fr;gap:18px}.side,.panel{background:#fbfaf4e8;border:1px solid #d8d1bd;border-radius:18px;box-shadow:var(--shadow)}.side{padding:16px;height:max-content}.side-label{font:13px 'Noto Serif SC';color:#a28b5d;letter-spacing:3px;padding:8px 10px 13px}.nav{display:flex;flex-direction:column;gap:5px}.nav button{border:0;text-align:left;border-radius:11px;background:transparent;padding:12px;color:#667986}.nav button.active{background:#e5eef1;color:#345773;border-left:3px solid #b59a62}.side-note{font-family:'Long Cang','Noto Serif SC',serif;font-size:18px;border-top:1px solid var(--line);margin-top:16px;padding:15px 9px 4px;font:13px/1.9 'Noto Serif SC';color:#8c8a7f}
+.panel{padding:23px;min-height:460px}.panel-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin-bottom:18px}.panel-head h3{font:600 24px 'Playfair Display','Noto Serif',serif;margin:0;color:#3d617d}.panel-head p{font-size:12px;color:#89949a;margin:6px 0 0}.tools{display:flex;gap:8px;flex-wrap:wrap}
+input,textarea,select{width:100%;border:1px solid #d7d4c8;background:#fffdf8;border-radius:11px;padding:12px 13px;color:#314b60;font:14px 'DM Sans';outline:none}input:focus,textarea:focus,select:focus{border-color:#8eabc0;box-shadow:0 0 0 3px #8eabc022}textarea{min-height:115px;resize:vertical}.search{margin:0 0 15px}.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.item{background:linear-gradient(145deg,#fffdf8,#f0f5f3);border:1px solid #ded8c7;border-radius:14px;padding:16px;position:relative}.item .tag{font-size:10px;letter-spacing:1.5px;color:#a18a5d}.item h4{font:600 19px 'Noto Serif',serif;margin:9px 0 6px;color:#385b77}.item p{white-space:pre-wrap;line-height:1.7;font-size:13px;color:#74818a;margin:0}.item .meta{margin-top:12px;color:#9a9b91;font-size:11px}.item-actions{display:flex;gap:6px;margin-top:12px}.item-actions button{padding:6px 11px;font-size:11px}.empty{grid-column:1/-1;border:1px dashed #cfc8b4;border-radius:14px;padding:38px 18px;text-align:center;color:#8b9290;line-height:2}
+footer{font-family:'Long Cang','Noto Serif SC',serif;font-size:17px;text-align:center;padding:25px;color:#8d9696;font:12px 'Noto Serif SC';letter-spacing:2px}
+.modal{position:fixed;inset:0;background:#1f354755;display:none;align-items:center;justify-content:center;padding:18px;z-index:5}.modal.show{display:flex}.dialog{width:min(620px,100%);background:#fbfaf4;border:1px solid #c9b783;border-radius:20px;padding:23px;box-shadow:0 25px 80px #152b3b44;max-height:90vh;overflow:auto}.dialog h3{font:600 22px 'Playfair Display','Noto Serif',serif;margin:0 0 18px}.field{margin:12px 0}.field label{display:block;font-size:12px;color:#7d8588;margin:0 0 7px}.dialog-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}.hint{font-size:12px;color:#899397;line-height:1.7}
+
+
+
+body.reader-open>header,body.reader-open>.hero,body.reader-open>footer{display:none}
+body.reader-open main{padding-top:24px}
+/* A separate reading page for every archive section */
+.reader-page{max-width:1080px;margin:0 auto 50px;padding:25px 30px 38px;border:1px solid #c9bd9d;border-radius:22px;background:linear-gradient(145deg,#fffdf7f2,#eef4f2f4);box-shadow:0 20px 60px #39556a18;min-height:620px;position:relative;overflow:hidden}
+.reader-page:before{content:"";position:absolute;inset:12px;border:1px solid #d9cfb6;border-radius:15px;pointer-events:none}
+.reader-top,.reader-heading,.reader-tabs,.reader-tools,.reader-items,.reader-footer{position:relative;z-index:1}
+.reader-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.reader-seal{font:26px 'Ma Shan Zheng','Noto Serif SC';color:#a78b54;letter-spacing:3px}
+.reader-heading{text-align:center;padding:38px 12px 20px}
+.reader-kicker{font-size:10px;letter-spacing:4px;color:#aa9462}
+.reader-heading h2{font:600 clamp(36px,6vw,54px) 'Playfair Display','Noto Serif',serif;color:#456985;letter-spacing:7px;margin:12px 0 6px}
+.reader-heading p{color:#87949a;font:19px 'Noto Serif',serif;letter-spacing:2px;margin:0}
+.reader-rule{color:#b49a62;margin-top:17px;letter-spacing:10px}
+.reader-tabs{display:flex;justify-content:center;gap:7px;flex-wrap:wrap;margin:12px 0 22px}
+.reader-tabs button{font-size:12px;padding:9px 14px}
+.reader-tabs button.active{background:#e1edf1;border-color:#9eb5c1;color:#3d607a}
+.reader-tools{display:flex;gap:10px;max-width:700px;margin:0 auto 18px}
+.reader-items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.reader-items .item{background:#fffdf8e8}
+.reader-footer{text-align:center;margin:36px 0 0;color:#a58f60;font:20px 'Noto Serif',serif;letter-spacing:3px}
+.glitter{opacity:.95}
+.glitter path,.glitter circle{transform-box:fill-box;transform-origin:center;animation:glint 1.45s ease-in-out infinite}
+.glitter path:nth-child(2n),.glitter circle:nth-child(2n){animation-delay:.35s}
+.glitter path:nth-child(3n),.glitter circle:nth-child(3n){animation-delay:.72s}
+@keyframes glint{0%,100%{opacity:.18;transform:scale(.45) rotate(0deg)}45%{opacity:1;transform:scale(1.18) rotate(35deg)}}
+
+/* Origami crane page-transition */
+#craneFlight{position:fixed;z-index:20;left:-130px;top:42%;width:112px;height:86px;pointer-events:none;opacity:0;filter:drop-shadow(0 8px 8px #496b8428)}
+#craneFlight.fly{animation:craneAcross 2.8s cubic-bezier(.35,.05,.25,1) forwards}
+#craneFlight svg{width:100%;height:100%;overflow:visible}
+#craneFlight .wing{transform-origin:50% 72%;animation:wingBeat .62s ease-in-out infinite alternate}
+#craneFlight .trail{stroke-dasharray:4 8;animation:trailDash .45s linear infinite}
+@keyframes craneAcross{0%{transform:translateX(0) translateY(24px) rotate(-7deg) scale(.82);opacity:0}12%{opacity:1}48%{transform:translateX(42vw) translateY(-24px) rotate(3deg) scale(1);opacity:1}82%{transform:translateX(78vw) translateY(12px) rotate(-2deg) scale(.96);opacity:1}100%{transform:translateX(calc(100vw + 180px)) translateY(-8px) rotate(5deg) scale(.9);opacity:0}}
+@keyframes wingBeat{from{transform:rotateX(0deg)}to{transform:rotateX(32deg)}}
+@keyframes trailDash{to{stroke-dashoffset:-24}}
+.panel.page-arrive{animation:pageArrive .48s ease both}
+@keyframes pageArrive{from{opacity:.45;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+.nav button{position:relative;overflow:hidden}
+.nav button.active:after{content:"";position:absolute;right:11px;top:50%;width:5px;height:5px;border-radius:50%;background:#b59a62;transform:translateY(-50%)}
+
+@media(max-width:760px){.reader-page{padding:18px 15px 28px;margin:0 12px 35px;min-height:560px}.reader-heading{padding-top:28px}.reader-heading h2{letter-spacing:3px}.reader-tabs{gap:5px}.reader-tabs button{padding:8px 10px;font-size:10px}.reader-tools{flex-direction:column}.reader-items{grid-template-columns:1fr}.reader-seal{font-size:21px}header{padding:20px 16px;align-items:flex-start}.brand h1{font-size:20px}.header-actions{justify-content:flex-end}.header-actions button{padding:8px 11px;font-size:11px}.hero,main{padding-left:15px;padding-right:15px}.hero-inner{padding:32px 24px}.hero-inner:after{right:-10px;top:5px;font-size:130px}.stats{gap:8px}.stat{padding:13px 5px}.stat b{font-size:22px}.stat span{font-size:10px}.layout{grid-template-columns:1fr}.side{padding:10px}.side-label{padding:5px 8px}.nav{display:grid;grid-template-columns:repeat(2,1fr)}.nav button{padding:10px;font-size:12px}.side-note{display:none}.panel{padding:16px}.panel-head{flex-direction:column}.items{grid-template-columns:1fr}.hero h2{letter-spacing:3px}.hero .sub{font-size:16px;letter-spacing:3px}}
+</style>
+</head>
+<body>
+<div id="craneFlight" aria-hidden="true">
+ <svg viewBox="0 0 150 105" xmlns="http://www.w3.org/2000/svg">
+  <path class="trail" d="M4 82 C38 67 55 91 82 72" fill="none" stroke="#b59a62" stroke-width="1.5" opacity=".7"/>
+  <path d="M72 55 L18 24 L53 62 L73 56 L111 20 L91 64 L73 56 L83 88 L69 68 L58 91 L65 60 Z" fill="#fbfcf8" stroke="#6f91a8" stroke-width="2" stroke-linejoin="round"/>
+  <path class="wing" d="M72 55 L18 24 L66 61 Z" fill="#e6f0f3" stroke="#6f91a8" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M72 55 L111 20 L83 62 Z" fill="#d8e7ed" stroke="#6f91a8" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M72 55 L83 88 L69 68 L58 91 L65 60" fill="none" stroke="#6f91a8" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M111 20 L132 13 L120 30" fill="#f7f8f2" stroke="#6f91a8" stroke-width="1.7" stroke-linejoin="round"/>
+  <circle cx="126" cy="19" r="1.8" fill="#b59a62"/>
+  <g class="glitter">
+   <path d="M17 65 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z" fill="#d4b96f"/>
+   <path d="M38 84 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z" fill="#fffdf0"/>
+   <path d="M48 42 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z" fill="#d4b96f"/>
+   <circle cx="8" cy="47" r="2.2" fill="#fffdf0"/><circle cx="31" cy="31" r="1.8" fill="#d4b96f"/>
+   <circle cx="53" cy="94" r="1.5" fill="#fffdf0"/><circle cx="2" cy="92" r="1.6" fill="#d4b96f"/>
+  </g>
+ </svg>
+</div>
+<header>
+ <div class="brand"><div class="seal han-calligraphy">春</div><div><h1 class="han-calligraphy">乔春书</h1><p>KIỀU XUÂN THƯ · 私人藏书阁</p></div></div>
+ <div class="header-actions"><button class="gold" id="exportBtn">↓ Xuất thư khố</button><button id="importBtn">↑ Nhập dữ liệu</button><button class="primary" id="addTop">＋ Ghi chép</button><input id="importFile" type="file" accept="application/json" hidden></div>
+</header>
+<section class="hero"><div class="hero-inner">
+ <div class="hero-kicker">✧ <span class="han-calligraphy">私人典藏</span> · XUÂN THƯ TÀNG ✧</div>
+ <h2>Kiều Xuân Thư</h2><div class="sub han-calligraphy">乔 · 春 · 书</div>
+ <p>Một góc thư phòng dành riêng cho những danh tự, thi văn và tâm tư do chính tay người viết. Mong từng con chữ đều có nơi để trở về.</p>
+</div></section>
+<main>
+ <div id="homeView">
+ <div class="stats">
+  <div class="stat"><b id="countAll">0</b><span>Trang lưu trữ</span></div>
+  <div class="stat"><b id="countNames">0</b><span>Danh tự</span></div>
+  <div class="stat"><b id="countPoems">0</b><span>Thi văn</span></div>
+ </div>
+ <div class="layout">
+  <aside class="side"><div class="side-label">✧ <span class="han-calligraphy">藏书目录</span> · MỤC LỤC ✧</div><nav class="nav" id="nav">
+   <button class="active" data-cat="all">⌂　Toàn thư khố</button><button data-cat="names">❖　Danh tự các</button><button data-cat="poems">❀　Thi văn các</button><button data-cat="notes">✧　Tâm ký các</button><button data-cat="characters">♧　Nhân vật phổ</button>
+  </nav><div class="side-note"><span class="han-calligraphy">「 落笔成诗，藏字为春 」</span><br>Hạ bút thành thơ, lưu chữ thành xuân.</div></aside>
+  <section class="panel">
+   <div class="panel-head"><div><h3 id="sectionTitle">Toàn thư khố</h3><p id="sectionDesc">Những điều đã viết, đều được trân trọng lưu giữ.</p></div><div class="tools"><button class="primary" id="addBtn">＋ Thêm mục mới</button></div></div>
+   <input class="search" id="search" placeholder="Tìm kiếm tên, câu thơ, từ khóa...">
+   <div class="items" id="items"></div>
+  </section>
+ </div>
+ </div>
+ <section id="pageView" class="reader-page" hidden>
+  <div class="reader-top"><button id="backHome">← Trở về thư phòng</button><div class="reader-seal han-calligraphy">乔春书 · 藏</div></div>
+  <div class="reader-heading"><div class="reader-kicker">✧ KIỀU XUÂN THƯ · 私人典藏 ✧</div><h2 id="readerTitle">Danh tự các</h2><p id="readerDesc"></p><div class="reader-rule">✧　❧　✧</div></div>
+  <div class="reader-tabs" id="readerTabs">
+   <button data-cat="all">Toàn thư khố</button><button data-cat="names">Danh tự các</button><button data-cat="poems">Thi văn các</button><button data-cat="notes">Tâm ký các</button><button data-cat="characters">Nhân vật phổ</button>
+  </div>
+  <div class="reader-tools"><input id="pageSearch" placeholder="Tìm trong trang này..."><button class="primary" id="pageAdd">＋ Ghi chép mới</button></div>
+  <div class="reader-items" id="pageItems"></div>
+  <div class="reader-footer">「 一字一念，皆是春藏 」</div>
+ </section>
+</main>
+<footer><span class="han-calligraphy">青鹤衔春 · 纸上生花 · 乔春书</span></footer>
+<div class="modal" id="modal"><div class="dialog">
+ <h3 id="modalTitle">Thêm ghi chép</h3>
+ <div class="field"><label>Phân loại</label><select id="fCat"><option value="names">Danh tự các</option><option value="poems">Thi văn các</option><option value="notes">Tâm ký các</option><option value="characters">Nhân vật phổ</option></select></div>
+ <div class="field"><label>Tiêu đề / Danh tự</label><input id="fTitle" placeholder="Ví dụ: Chử Thiều Xuân · 褚韶春"></div>
+ <div class="field"><label>Nội dung / Ý nghĩa / Ghi chú</label><textarea id="fBody" placeholder="Viết điều muốn lưu giữ tại đây..."></textarea></div>
+ <div class="field"><label>Từ khóa (cách nhau bằng dấu phẩy)</label><input id="fTags" placeholder="hán việt, nhân vật, thơ tình..."></div>
+ <div class="dialog-actions"><button id="cancel">Hủy</button><button class="primary" id="save">Lưu vào thư khố</button></div>
+</div></div>
+<script>
+const KEY='qiaochunshu_archive_v1';
+let entries=JSON.parse(localStorage.getItem(KEY)||'[]'), current='all', editing=null;
+const $=id=>document.getElementById(id);
+const titles={all:['Toàn thư khố','Những điều đã viết, đều được trân trọng lưu giữ.'],names:['Danh tự các','Lưu giữ những danh xưng và ý nghĩa riêng.'],poems:['Thi văn các','Nơi trú ngụ của thi ý và câu chữ.'],notes:['Tâm ký các','Những ý niệm, lời nhắn và trang viết riêng.'],characters:['Nhân vật phổ','Thân thế và câu chuyện của những nhân vật.']};
+const catName={names:'DANH TỰ',poems:'THI VĂN',notes:'TÂM KÝ',characters:'NHÂN VẬT'};
+function persist(){localStorage.setItem(KEY,JSON.stringify(entries));render();if(!$('pageView').hidden)renderReader()}
+function esc(s=''){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function render(){
+ $('countAll').textContent=entries.length;$('countNames').textContent=entries.filter(x=>x.cat==='names').length;$('countPoems').textContent=entries.filter(x=>x.cat==='poems').length;
+ $('sectionTitle').textContent=titles[current][0];$('sectionDesc').textContent=titles[current][1];
+ const q=$('search').value.trim().toLowerCase();
+ const list=entries.filter(x=>(current==='all'||x.cat===current)&&(!q||[x.title,x.body,x.tags].join(' ').toLowerCase().includes(q)));
+ $('items').innerHTML=list.length?list.map(x=>`<article class="item"><div class="tag">✧ ${catName[x.cat]} ✧</div><h4>${esc(x.title)}</h4><p>${esc(x.body)}</p><div class="meta">${esc(x.tags||'')} · ${new Date(x.updated).toLocaleDateString('vi-VN')}</div><div class="item-actions"><button onclick="editEntry('${x.id}')">Chỉnh sửa</button><button onclick="deleteEntry('${x.id}')">Xóa</button></div></article>`).join(''):'<div class="empty">「 此处尚无墨迹 」<br>Thư khố còn trống. Hãy để nàng đặt nét mực đầu tiên tại đây.</div>';
+}
+function openModal(x=null){editing=x?.id||null;$('modalTitle').textContent=x?'Chỉnh sửa ghi chép':'Thêm ghi chép mới';$('fCat').value=x?.cat||(current==='all'?'names':current);$('fTitle').value=x?.title||'';$('fBody').value=x?.body||'';$('fTags').value=x?.tags||'';$('modal').classList.add('show')}
+function closeModal(){$('modal').classList.remove('show')}
+function editEntry(id){const x=entries.find(e=>e.id===id);if(x)openModal(x)}
+function deleteEntry(id){if(confirm('Xóa ghi chép này khỏi thư khố?')){entries=entries.filter(x=>x.id!==id);persist()}}
+$('save').onclick=()=>{let title=$('fTitle').value.trim();if(!title){alert('Hãy nhập tiêu đề hoặc danh tự trước nhé.');return}let old=entries.find(x=>x.id===editing);let x={id:editing||crypto.randomUUID(),cat:$('fCat').value,title,body:$('fBody').value.trim(),tags:$('fTags').value.trim(),updated:Date.now()};if(old)entries=entries.map(e=>e.id===editing?x:e);else entries.unshift(x);persist();closeModal()};
+$('cancel').onclick=closeModal;$('addBtn').onclick=()=>openModal();$('addTop').onclick=()=>openModal();$('search').oninput=render;
+let pageTimer;
+function renderReader(){
+ $('readerTitle').textContent=titles[current][0];
+ $('readerDesc').textContent=titles[current][1];
+ document.querySelectorAll('#readerTabs button').forEach(b=>b.classList.toggle('active',b.dataset.cat===current));
+ const q=$('pageSearch').value.trim().toLowerCase();
+ const list=entries.filter(x=>(current==='all'||x.cat===current)&&(!q||[x.title,x.body,x.tags].join(' ').toLowerCase().includes(q)));
+ $('pageItems').innerHTML=list.length?list.map(x=>`<article class="item"><div class="tag">✧ ${catName[x.cat]} ✧</div><h4>${esc(x.title)}</h4><p>${esc(x.body)}</p><div class="meta">${esc(x.tags||'')} · ${new Date(x.updated).toLocaleDateString('vi-VN')}</div><div class="item-actions"><button onclick="editEntry('${x.id}')">Chỉnh sửa</button><button onclick="deleteEntry('${x.id}')">Xóa</button></div></article>`).join(''):'<div class="empty">「 此处尚无墨迹 」<br>Thư khố còn trống. Hãy để nàng đặt nét mực đầu tiên tại đây.</div>';
+}
+function flyToPage(cat){
+ current=cat;
+ const crane=$('craneFlight');
+ crane.classList.remove('fly'); void crane.offsetWidth; crane.classList.add('fly');
+ clearTimeout(pageTimer);
+ pageTimer=setTimeout(()=>{
+  $('homeView').hidden=true;$('pageView').hidden=false;document.body.classList.add('reader-open');
+  renderReader();
+  $('pageView').classList.remove('page-arrive');void $('pageView').offsetWidth;$('pageView').classList.add('page-arrive');
+  window.scrollTo({top:0,behavior:'smooth'});
+ },850);
+}
+$('nav').onclick=e=>{let b=e.target.closest('button[data-cat]');if(!b)return;flyToPage(b.dataset.cat)};
+$('readerTabs').onclick=e=>{let b=e.target.closest('button[data-cat]');if(!b||b.dataset.cat===current)return;flyToPage(b.dataset.cat)};
+$('backHome').onclick=()=>{const crane=$('craneFlight');crane.classList.remove('fly');void crane.offsetWidth;crane.classList.add('fly');setTimeout(()=>{$('pageView').hidden=true;$('homeView').hidden=false;document.body.classList.remove('reader-open');current='all';document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.cat==='all'));render();window.scrollTo({top:0,behavior:'smooth'})},1050)};
+$('pageSearch').oninput=renderReader;
+$('pageAdd').onclick=()=>openModal(null);
+
+$('exportBtn').onclick=()=>{let blob=new Blob([JSON.stringify({app:'Kiều Xuân Thư',version:1,entries},null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='kieu-xuan-thu-du-lieu.json';a.click();URL.revokeObjectURL(a.href)};
+$('importBtn').onclick=()=>$('importFile').click();
+$('importFile').onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let d=JSON.parse(await f.text());if(!Array.isArray(d.entries))throw Error();if(confirm('Nhập dữ liệu sẽ ghép các mục vào thư khố hiện tại. Tiếp tục?')){entries=[...d.entries,...entries];persist();alert('Đã nhập dữ liệu.')}}catch(_){alert('Tệp không đúng định dạng thư khố.')}e.target.value=''};
+render();
+</script>
+</body></html>
